@@ -1,0 +1,43 @@
+{
+  "name": "blueblood",
+  "version": "1.0.0",
+  "description": "Daily Product Hunt scout — auto-fetches top products, classifies by your workspace context, and helps you act on discoveries",
+  "type": "module",
+  "bin": {
+    "blueblood": "./src/cli.js"
+  },
+  "files": [
+    "src/",
+    "skills/",
+    ".env.example"
+  ],
+  "scripts": {
+    "digest": "node src/cli.js digest",
+    "scout": "node src/cli.js scout",
+    "scaffold": "node src/cli.js scaffold",
+    "context": "node src/cli.js context",
+    "start": "node src/cli.js digest"
+  },
+  "keywords": [
+    "producthunt",
+    "product-hunt",
+    "digest",
+    "cli",
+    "automation",
+    "developer-tools",
+    "openclaw"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-username/blueblood"
+  },
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "commander": "^14.0.3",
+    "dotenv": "^17.3.1"
+  }
+}
